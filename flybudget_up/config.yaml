@@ -1,5 +1,5 @@
 name: Allotment
-version: '0.2.0-up.152'
+version: '0.2.0-up.182'
 slug: flybudget_up
 description: Every dollar gets its plot. A private, password-protected budget with native Up Bank imports.
 arch:
@@ -41,4 +41,4 @@ schema:
   smtp_password: password?
   smtp_from: email?
 image: ghcr.io/tvrooi/flybudget-ha
-url: https://github.com/tvrooi/Allotment/tree/dc43d3ca9222c2e7c54a3352c5ab01c80b42455e
+url: https://github.com/tvrooi/Allotment/tree/9c5f50da9aae75b1c464fbd481916dfb9fab6c53
