@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0-up.184",
+  "version": "0.2.0-up.185",
   "source_repository": "tvrooi/Allotment",
-  "source_commit": "d4ccbc47cc49a1d75ef752eb1d6eb85d6125e053",
+  "source_commit": "613174913b7175155b9d2084bb58a10845939de4",
   "image": "ghcr.io/tvrooi/flybudget-ha",
-  "image_digest": "sha256:b808768406f4f888b1ce37225bd7af7749eb3eb10cccc17bb7c6e1aaedca3983",
+  "image_digest": "sha256:fbc8ef9f13e01edd7d39cf394633ad4654efef94498de4d038620e1318bfb920",
   "files": {
-    "config.yaml": "c08e42dc11070087aa3fb5c6ab6778a600f4d1735b3ee4f74ff0f6f3a015c179",
+    "config.yaml": "2adcea2ac51afd17e4dae0e1fd9cbfd49674771c1999f1c2143a374ad7c6f3f9",
     "README.md": "154ecda8f7c92416537d6425ceb4203e371b81aabf998e9cc87d901df80aa3a2",
     "DOCS.md": "4d18d26652490ef6e9d3535f617c8040727c49d100ecdd715c69682003d47cbc",
-    "CHANGELOG.md": "a4447bc08106afd0b23faa5a90f360cb48c1d3695d4e0e6c518f1c5c824fea15",
+    "CHANGELOG.md": "c6f6dac0d406d2e5737955ec4338cdc77492b2fcce8d16bb5b7413f70d7ca71d",
     "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
     "icon.png": "4f0b1743385d16ab31b07146b5ee13bd372ab5988ea54d9e9b37ba967219dbe0"
   }
